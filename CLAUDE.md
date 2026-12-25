@@ -10,8 +10,8 @@ every change** — nothing is deleted from Google Photos or posted to Maps autom
 
 ## Terminal Command Rules
 
-**CRITICAL**: Always combine directory change and command in a single line, with absolute Windows
-paths. Shell working directory does not persist between tool calls.
+Put the directory change and the command on one line, with absolute Windows paths. The working
+directory may not carry over between tool calls, so a command on its own can run in the wrong folder.
 
 ```powershell
 # ✅ Correct
